@@ -1,5 +1,5 @@
 {
-    "name": "14-Expansión_Sensor siguelíneas",
+    "name": "14-Expansión_Sensor siguelíneas - Copia",
     "description": "",
     "dependencies": {
         "core": "*",
@@ -20,5 +20,6 @@
     },
     "supportedTargets": [
         "microbit"
-    ]
+    ],
+    "preferredEditor": "blocksprj"
 }
